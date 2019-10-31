@@ -38,6 +38,6 @@ tree.forEach(node -> {
 ### Get a node`s rank:
 `int rank = tree.getNodeRank(node122);//return 2`
 ### Enum all child of node 12:
-Will valid in 0.1.9
+Will be valid in 0.1.9
 
 
