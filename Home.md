@@ -12,14 +12,14 @@
 `ListTree.TreeNode node2 = tree.addNode(null, "2", R.layout.item_layout_id);`
 
 ### Add child nodes to root node1: 
-`ListTree.TreeNode node10 = tree.addNode(node1, "1-0", R.layout.contacts_contact_item);`<br/>
-`ListTree.TreeNode node11 = tree.addNode(node1, "1-1", R.layout.contacts_contact_item);`<br/>
-`ListTree.TreeNode node12 = tree.addNode(node1, "1-2", R.layout.contacts_contact_item);`
+`ListTree.TreeNode node10 = tree.addNode(node1, "1-0", R.layout.item_layout_id);`<br/>
+`ListTree.TreeNode node11 = tree.addNode(node1, "1-1", R.layout.item_layout_id);`<br/>
+`ListTree.TreeNode node12 = tree.addNode(node1, "1-2", R.layout.item_layout_id);`
 
 ### Add child nodes to  node12:
-`ListTree.TreeNode node120 = tree.addNode(node1, "1-2-0", R.layout.contacts_contact_item);`<br/>
-`ListTree.TreeNode node121 = tree.addNode(node1, "1-2-1", R.layout.contacts_contact_item);`<br/>
-`ListTree.TreeNode node122 = tree.addNode(node1, "1-2-2", R.layout.contacts_contact_item);`
+`ListTree.TreeNode node120 = tree.addNode(node1, "1-2-0", R.layout.item_layout_id);`<br/>
+`ListTree.TreeNode node121 = tree.addNode(node1, "1-2-1", R.layout.item_layout_id);`<br/>
+`ListTree.TreeNode node122 = tree.addNode(node1, "1-2-2", R.layout.item_layout_id);`
 
 ### Insert a node to node12 as it`s first child:
 `tree.insertNode(node12,0,"1-2-new",0);`
