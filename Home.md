@@ -7,9 +7,9 @@
 `private ListTree tree = new ListTree();`
 
 ### Then add root nodes(parament _parent_ shuoud be **null**):
-`ListTree.TreeNode node0 = tree.addNode(null, "0", R.layout.item_layout_id);`
-`ListTree.TreeNode node1 = tree.addNode(null, "1", R.layout.item_layout_id);`
-`ListTree.TreeNode node2 = tree.addNode(null, "2", R.layout.item_layout_id);`
+`ListTree.TreeNode node0 = tree.addNode(null, "0", R.layout.item_layout_id);
+ListTree.TreeNode node1 = tree.addNode(null, "1", R.layout.item_layout_id);
+ListTree.TreeNode node2 = tree.addNode(null, "2", R.layout.item_layout_id);`
 
 ### Add child nodes to root node1: 
 `ListTree.TreeNode node10 = tree.addNode(node1, "1-0", R.layout.contacts_contact_item);`
