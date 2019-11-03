@@ -1,8 +1,11 @@
 # Gradle Dependency：
 'implementation 'com.niuedu:recyclerlisttreeview:xxx'
+
 ## Exampe:
+
 ### First ,create a tree: 
 `private ListTree tree = new ListTree();`
+
 ### Then add root nodes(parament _parent_ shuoud be **null**):
 `ListTree.TreeNode node0 = tree.addNode(null, "0", R.layout.item_layout_id);`
 `ListTree.TreeNode node1 = tree.addNode(null, "1", R.layout.item_layout_id);`
@@ -34,11 +37,11 @@ tree.forEach(node -> {
 `int rank = tree.getNodeRank(node122);//return 2`
 
 ### Enum all child of node 12:
-ListTree.TreeNode child = tree.getFirstChild(node12);
-while (child!=null){
-    System.out.println(child.getData().toString());
-    child = tree.getNextSibling(child);
-}
+`ListTree.TreeNode child = tree.getFirstChild(node12);`
+`while (child!=null){`
+    `System.out.println(child.getData().toString());`
+    `child = tree.getNextSibling(child);`
+`}`
 
 
 
